@@ -1,2 +1,7 @@
-
-tkinter
+# No third-party packages. Everything used ships with CPython:
+#   tkinter   - UI and canvas rendering (bundled with the official installer)
+#   winsound  - sound effects on Windows; silently skipped elsewhere
+#   json, pathlib, random, threading
+#
+# Linux users may need the system package first, e.g.
+#   sudo apt install python3-tk

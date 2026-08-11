@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+
+# Written at runtime: high scores and preferences are per-player, not per-repo.
+savedata.json
